@@ -6,6 +6,8 @@
 
 **[Take the final exam](https://shrek696.github.io/DuckExplains-29/)**
 
+[Part 30 — Final Explainer Lesson: Cybersecurity](https://shrek696.github.io/DuckExplains-30/)
+
 28 lessons. 100 questions. One final challenge.
 
 An interactive final exam covering programming, databases, networking,

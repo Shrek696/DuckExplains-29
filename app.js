@@ -180,6 +180,7 @@ function home() {
     <section class="intro stack"><h2>You have explored how modern technology works.<br>Now it is time to put your knowledge to the test.</h2>
     <p>This examination combines technical knowledge, practical reasoning, code analysis and real-world IT scenarios.</p></section>
     <details class="other-parts"><summary>Explore Previous Lessons</summary><nav aria-label="Lessons">${Array.from({ length: 28 }, (_, i) => part(i + 1)).join("")}</nav></details>
+    <a href="https://shrek696.github.io/DuckExplains-30/" target="_blank" rel="noopener noreferrer" class="part-button" style="margin-top:16px;padding:8px 20px;text-wrap:balance">Part 30 — Final Explainer Lesson: Cybersecurity</a>
     <footer>DuckExplains · Part 29 · Independent educational project</footer>`,
   );
 }
