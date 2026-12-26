@@ -582,6 +582,8 @@ button[aria-pressed="true"] {
   height: 21px;
 }
 .letter {
+  flex: 0 0 18px;
+  text-align: center;
   font: 24px var(--chunky);
 }
 fieldset.stack {
