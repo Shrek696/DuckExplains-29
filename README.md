@@ -4,6 +4,8 @@
 
 ## Ultimate IT Final Exam
 
+**[Take the final exam](https://shrek696.github.io/DuckExplains-29/)**
+
 28 lessons. 100 questions. One final challenge.
 
 An interactive final exam covering programming, databases, networking,
